@@ -7,7 +7,7 @@ Native SwiftUI prototype for BD BJJ Academy in Clermont, FL. The app mirrors the
 - Home dashboard with trial CTAs, program carousel, quick actions, and academy highlights
 - Program detail screens for Jiu-Jitsu, Muay Thai, Taekwondo, After School Program, and Summer Camp
 - Filterable class schedule using sample data that can later move to Firestore or a JSON feed
-- Gallery grid with full-screen photo preview using remote Unsplash placeholders
+- Gallery grid with full-screen placeholder tiles ready for approved academy photos or Instagram imports
 - About, instructor bio, membership, contact, Apple Maps, phone, email, WhatsApp, share sheet, and notification permission flows
 - Localization-ready string catalog for English, Portuguese, and Spanish
 - iOS 17+ SwiftUI target with dark mode-friendly colors
