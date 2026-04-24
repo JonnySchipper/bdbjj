@@ -1,0 +1,42 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "About" : {
+      "localizations" : {
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Acerca de" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Sobre" } }
+      }
+    },
+    "Gallery" : {
+      "localizations" : {
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Galeria" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Galeria" } }
+      }
+    },
+    "Home" : {
+      "localizations" : {
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Inicio" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Início" } }
+      }
+    },
+    "More" : {
+      "localizations" : {
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Más" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Mais" } }
+      }
+    },
+    "Programs" : {
+      "localizations" : {
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Programas" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Programas" } }
+      }
+    },
+    "Schedule" : {
+      "localizations" : {
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Horario" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Agenda" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
